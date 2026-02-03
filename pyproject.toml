@@ -13,6 +13,8 @@ dependent-packages = []
 pydantic = "^1.10"
 python-dotenv = "^1.0"
 pytest = "^7.0"
+fastapi = "^0.95.0"
+uvicorn = {extras = ["standard"], version = "^0.22.0"}
 
 [tool.poetry.dev-dependencies]
 # add dev dependencies here
