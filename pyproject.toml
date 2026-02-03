@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-interview-bot-py"
+version = "0.1.0"
+description = "Python port of AI Interview Bot engine"
+readme = "README.md"
+dependent-packages = []
+
+[project.dependencies]
+pydantic = "^1.10"
+python-dotenv = "^1.0"
+pytest = "^7.0"
+
+[tool.poetry.dev-dependencies]
+# add dev dependencies here
